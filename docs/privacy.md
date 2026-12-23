@@ -1,8 +1,8 @@
 
 PRIVACY POLICY
-Last updated: [DATE]
+Last updated: 20 dec 2026
 
-This Privacy Policy explains how [COMPANY NAME] ("Voicall", "we", "us", "our") collects, uses, and protects your personal data when you use the Voicall app.
+This Privacy Policy explains how XEN LIMITED ("Voicall", "we", "us", "our") collects, uses, and protects your personal data when you use the Voicall app.
 
 We comply with the Nigeria Data Protection Act 2023 ("NDPA") and the guidance of the Nigeria Data Protection Commission ("NDPC"). This Policy is written to be read alongside the NDPA.
 
@@ -10,7 +10,7 @@ We comply with the Nigeria Data Protection Act 2023 ("NDPA") and the guidance of
 Data Controller: voicall
 RC number: pending
 Registered address: pending
-Contact: abubakarmusa08132@gmail.com 
+Contact: xentechnologieslimited@gmail.com 
 
 
 
@@ -113,7 +113,7 @@ Transfer is necessary to perform a contract with you
 We rely on appropriate safeguards (the vendor's Data Processing Agreement + standard contractual clauses) for transfers to these providers.
 
 8. Your rights under the NDPA
-You have the following rights. To exercise any of them, email abubakarmusa08132@gmail.com:
+You have the following rights. To exercise any of them, email xentechnologieslimited@gmail.com:
 
 Right	What it means
 Right of access	Ask for a copy of the personal data we hold about you
@@ -179,10 +179,9 @@ Website: https://ndpc.gov.ng
 Email: info@ndpc.gov.ng
 Address: 1919 Cadastral Zone C06, Mbora District, Opposite Efab City Estate Life Camp, FCT, Abuja.
 
-We ask that you contact us first at [EMAIL] so we can try to resolve the issue.
+We ask that you contact us first at xentechnologieslimited@gmail.com so we can try to resolve the issue.
 
 15. Contact
 Data Controller: voicall
-Data Protection Officer: [DPO NAME]
-Email: [EMAIL]
-Address: [ADDRESS]
+Email: xentechnologieslimited@gmail.com
+Address: no 3 tudun wada 
