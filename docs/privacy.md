@@ -34,25 +34,19 @@ Your government ID (NIN, passport, etc.)
 
 Any data from other apps on your device
 
-3. Contacts — how we handle them
+## 3. Contacts — how we handle them
+
 When you tap "Allow contacts access":
 
-Voicall reads your device's contact list
+1. Voicall reads your device's contact list to find friends already on the app
+2. Phone numbers are normalised and hashed on your device before upload
+3. Only hashes — never raw phone numbers — are sent to our server
+4. We return a list of matches (names of friends already on Voicall)
+5. Hashes are not stored beyond the request
 
-Each phone number is normalised and hashed on your device
+**Adding contacts:** When you tap "Add contact" in Voicall, we write a new entry to your phone's contact list (the same way WhatsApp does). We need `WRITE_CONTACTS` permission for this. The contact is written to your device — not to our servers. If you already have a contact with the same number, no duplicate is created.
 
-Only the hashes (not the raw phone numbers) are sent to our server
-
-Our server checks the hashes against registered Voicall users
-
-We return a list of matches (names of friends already on Voicall)
-
-Hashes are not stored beyond the request
-
-Your contact list is never uploaded in plain form, is never stored, and is never sold.
-
-If you decline contacts permission, you can still use Voicall — the People tab will show an "Allow contacts" prompt instead of your friends.
-
+We never upload your contact list in plain form. We never store your contact list on our servers. We never sell your contacts.
 4. How we use your data (lawful basis)
 Under section 25 of the NDPA, we process your data on these bases:
 
