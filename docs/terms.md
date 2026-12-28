@@ -144,7 +144,7 @@ Termination does not remove obligations that survive termination (for example, i
 15. Governing law and disputes
 These Terms are governed by the laws of the Federal Republic of Nigeria. Any dispute will be subject to the exclusive jurisdiction of the courts of Nigeria.
 
-Before filing a claim, you agree to contact us at abubakarmusa08132@gmail.com to try to resolve the dispute in good faith for at least 30 days.
+Before filing a claim, you agree to contact us at xentechnologieslimited@gmail.com to try to resolve the dispute in good faith for at least 30 days.
 
 16. Changes
 We may update these Terms. If we make material changes, we will:
