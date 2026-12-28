@@ -190,4 +190,3 @@ We ask that you contact us first at xentechnologieslimited@gmail.com so we can t
 15. Contact
 Data Controller: voicall
 Email: xentechnologieslimited@gmail.com
-Address: no 3 tudun wada 
