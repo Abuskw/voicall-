@@ -149,7 +149,7 @@ No call recording: we cannot leak what we do not store
 
 Token rotation: API keys, JWT secrets, and FCM tokens are rotated regularly
 
-No system is 100% secure. If you believe your account has been compromised, contact us immediately at abubakarmusa08132@gmail.com.
+No system is 100% secure. If you believe your account has been compromised, contact us immediately at xentechnologieslimited@gmail.com.
 
 10. Breach notification
 If a data breach occurs that poses a risk to your rights and freedoms, we will notify:
