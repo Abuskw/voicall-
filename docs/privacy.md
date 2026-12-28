@@ -6,6 +6,18 @@ This Privacy Policy explains how XEN LIMITED ("Voicall", "we", "us", "our") coll
 
 We comply with the Nigeria Data Protection Act 2023 ("NDPA") and the guidance of the Nigeria Data Protection Commission ("NDPC"). This Policy is written to be read alongside the NDPA.
 
+Calls — end-to-end encryption
+
+Voicall voice calls are end-to-end encrypted using DTLS-SRTP — the standard
+WebRTC encryption. The audio of a call is encrypted between your phone and the
+other person's phone. Our servers (including the relay servers that forward
+encrypted packets when a direct connection is not possible) cannot decrypt the
+audio.
+
+We do not record calls. We do store call metadata (who called whom, when, how
+long, and the outcome) to provide call history and for abuse handling — the
+same as WhatsApp.
+
 1. Who we are (Data Controller)
 Data Controller: voicall
 RC number: pending
@@ -149,7 +161,7 @@ You, as soon as reasonably practicable, if the breach is likely to result in hig
 11. Children
 Voicall is not directed to children under 18. We do not knowingly collect personal data from anyone under 18 without parental consent.
 
-If you believe a child under 18 has created an account, contact us at abubakarmusa08132@gmail.com and we will delete it.
+If you believe a child under 18 has created an account, contact us at xentechnologieslimited@gmail.com and we will delete it.
 
 12. Cookies and tracking
 The Voicall Android app does not use cookies.
