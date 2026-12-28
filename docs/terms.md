@@ -2,7 +2,7 @@ TERMS OF SERVICE
 Last updated: 15 dec 2026
 
 1. About Voicall
-Voicall is a voice-over-internet service operated by voicall ("Voicall", "we", "us", "our"), a company registered in Nigeria with RC number [RC NUMBER] and registered address [ADDRESS].
+Voicall is a voice-over-internet service operated by xen limited ("Voicall", "we", "us", "our"), a company registered in Nigeria with RC number 10088447 and registered address xen limited
 
 Voicall lets you make voice calls to other Voicall users over Wi-Fi or mobile data. Calls are carried over the internet using WebRTC technology. Voicall does not connect to normal phone numbers (PSTN) and does not use your airtime.
 
@@ -22,7 +22,7 @@ All activity under your account
 
 Providing accurate information (name, phone number)
 
-You must tell us immediately at [EMAIL] if you believe someone has accessed your account without permission.
+You must tell us immediately at xentechnologieslimited@gmail.com if you believe someone has accessed your account without permission.
 
 4. Acceptable use
 You agree not to use Voicall to:
@@ -159,6 +159,5 @@ Continued use after an update means you accept the new Terms.
 
 17. Contact
     voicall
-[ADDRESS]
-Email: [EMAIL]
-Complaints: [EMAIL]
+Email: xentechnologies@gmail.com
+
