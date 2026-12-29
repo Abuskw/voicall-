@@ -36,6 +36,17 @@ VoiceCall lets users make **voice calls over Wi-Fi or mobile data** to other Voi
 - **Contact-based discovery** — find friends who are already on VoiceCall from your phone contacts
 - **Available for Android**
 
+### Authentication — SMS OTP verification
+
+VoiceCall accounts are tied to a phone number. Users verify their phone number with a **6-digit One-Time Password (OTP)** sent via SMS on sign-up and login.
+
+- **OTP delivery:** SMS via Termii
+- **OTP length:** 6 numeric digits
+- **OTP expiry:** 5 minutes
+- **Attempts:** 3 per code
+- **Message type:** transactional only — no marketing or promotional SMS
+
+[See the full authentication flow →](https://voicall.com.ng/authentication)
 ### Technical details
 
 | | |
